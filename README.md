@@ -227,6 +227,7 @@ y   │                                                  │
 
 ## 🔍 Evaluation & Testing
 
+- **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** — Build two local n8n mission manifests and inspect the difference in recorded token counts. `TypeScript`
 - **[Ragas](https://github.com/explodinggradients/ragas)** — Evaluation framework for RAG pipelines (faithfulness, relevancy, etc.). `Python`
 - **[DeepEval](https://github.com/confident-ai/deepeval)** — Unit testing framework for LLMs. Jest-like syntax. `Python`
 - **[promptfoo](https://github.com/promptfoo/promptfoo)** — Test and evaluate LLM outputs systematically. Compare prompts and models. `TypeScript`
